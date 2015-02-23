@@ -1,2 +1,32 @@
 * [Home](https://github.com/raycoarana/baindo/wiki)
 * [Getting started](https://github.com/raycoarana/baindo/wiki/Getting-started)
+* Properties in ViewModels
+ * Single value property
+ * Collection properties
+ * Custom value properties
+* Views Bindings
+ * Text binding (TextView, EditText,...)
+ * Check binding (CompoundButton, CheckButton,...)
+ * Click binding (View)
+ * Longclick binding (View)
+ * Progress binding (ProgressBar and SeekBar)
+ * Visibility, Invisibility and Enabled binding (View)
+ * Adapter binding (AdapterView,...)
+ * Renderer binding
+ * Selected ítem binding
+ * Image and background binding (View, ImageView, ...)
+ * Rate binding (RatingView)
+ * Time binding (TimePicker)
+ * Date binding (DatePicker)
+ * Number binding (NumberPicker, ¿TextView?)
+ * RadioGroup binding (RadioGroup)
+ * Custom bindings 
+
+* ActionBar and menu bindings
+ * Click binding
+ * Search binding
+
+* Intent bindings
+* State bindings
+* Lifecycle events bindings
+* Using Baindo in your own activities/fragments base classes
