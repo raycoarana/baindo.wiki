@@ -1,9 +1,6 @@
 * [Home](https://github.com/raycoarana/baindo/wiki)
 * [Getting started](https://github.com/raycoarana/baindo/wiki/Getting-started)
-* Properties in ViewModels
- * Single value property
- * Collection properties
- * Custom value properties
+* [Properties in ViewModels](https://github.com/raycoarana/baindo/wiki/Properties-in-ViewModels)
 * Views Bindings
  * Text binding (TextView, EditText,...)
  * Check binding (CompoundButton, CheckButton,...)
