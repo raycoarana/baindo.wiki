@@ -29,7 +29,7 @@ public class SomeActivity extends Activity {
     public void onCreate(Bundle savedInstanceState) {
         ...
          
-        bind().text().of(R.id.mytext).to(mViewModel.MyText);
+        bind().text().of(R.id.mytext).to(mViewModel.MyText).readOnly();
     }
 
 }
