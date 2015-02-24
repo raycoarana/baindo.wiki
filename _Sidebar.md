@@ -2,8 +2,8 @@
 * [Getting started](https://github.com/raycoarana/baindo/wiki/Getting-started)
 * [Properties in ViewModels](https://github.com/raycoarana/baindo/wiki/Properties-in-ViewModels)
 * Views Bindings
- * Text binding (TextView, EditText,...)
- * Check binding (CompoundButton, CheckButton,...)
+ * [Text binding](https://github.com/raycoarana/baindo/wiki/Text-binding)
+ * [Check binding](https://github.com/raycoarana/baindo/wiki/Check-binding)
  * Click binding (View)
  * Longclick binding (View)
  * Progress binding (ProgressBar and SeekBar)
