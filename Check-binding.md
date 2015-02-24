@@ -31,7 +31,7 @@ public class SomeActivity extends Activity {
     public void onCreate(Bundle savedInstanceState) {
         ...
          
-        bind().check().of(R.id.mycheck).to(mViewModel.MyCheck);
+        bind().check().of(R.id.mycheck).to(mViewModel.MyCheck).readWrite();
     }
 
 }
