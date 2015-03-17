@@ -5,7 +5,7 @@
  * [Text binding](https://github.com/raycoarana/baindo/wiki/Text-binding)
  * [Check binding](https://github.com/raycoarana/baindo/wiki/Check-binding)
  * [Click binding](https://github.com/raycoarana/baindo/wiki/Click-binding)
- * Longclick binding (View)
+ * [LongClick binding](https://github.com/raycoarana/baindo/wiki/LongClick-binding)
  * [Progress binding](https://github.com/raycoarana/baindo/wiki/Progress-binding)
  * Visibility, Invisibility and Enabled binding (View)
  * Adapter binding (AdapterView,...)
