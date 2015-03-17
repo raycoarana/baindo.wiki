@@ -53,7 +53,6 @@ public class CountryRenderer extends BinderRenderer<CountryViewModel> {
     @Override
     public void bindViews() {
         CountryViewModel viewModel = getContent();
-        bind().click().of(android.R.id.text1).to(viewModel.ShowCommand);
         bind().text().of(android.R.id.text1).to(viewModel.Name).readOnly();
     }
 
@@ -86,7 +85,7 @@ public class CountriesAdapterFactory extends AdapterFactory<CountryViewModel> {
 }
 ```
 
-The only things we have to do now is bind the AdapterFactory with the ListView and the collection of items.
+The only thing we have to do now is to bind the AdapterFactory with the ListView and the collection of items.
 
 ```java
 public class CountriesActivity extends BaindoListActivity {
