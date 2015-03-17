@@ -4,9 +4,9 @@
 * Views Bindings
  * [Text binding](https://github.com/raycoarana/baindo/wiki/Text-binding)
  * [Check binding](https://github.com/raycoarana/baindo/wiki/Check-binding)
- * [Click binding] (https://github.com/raycoarana/baindo/wiki/Click-binding)
+ * [Click binding](https://github.com/raycoarana/baindo/wiki/Click-binding)
  * Longclick binding (View)
- * Progress binding (ProgressBar and SeekBar)
+ * [Progress binding](https://github.com/raycoarana/baindo/wiki/Progress-binding)
  * Visibility, Invisibility and Enabled binding (View)
  * Adapter binding (AdapterView,...)
  * Renderer binding
