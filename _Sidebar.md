@@ -8,7 +8,7 @@
  * [LongClick binding](https://github.com/raycoarana/baindo/wiki/LongClick-binding)
  * [Progress binding](https://github.com/raycoarana/baindo/wiki/Progress-binding)
  * Visibility, Invisibility and Enabled binding (View)
- * Adapter binding (AdapterView,...)
+ * [Adapter binding](https://github.com/raycoarana/baindo/wiki/Adapter-binding)
  * Renderer binding
  * Selected ítem binding
  * Image and background binding (View, ImageView, ...)
